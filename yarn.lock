@@ -6377,9 +6377,9 @@ slice-ansi@^4.0.0:
     is-fullwidth-code-point "^3.0.0"
 
 snyk@^1.410:
-  version "1.869.0"
-  resolved "https://registry.yarnpkg.com/snyk/-/snyk-1.869.0.tgz#59d6fda024b6f8b0e0e3d7e90ed9f0dc17dd9ed5"
-  integrity sha512-q1QrMUqwPCgt4o4Uz/19jPUCFCVwXge14aY+FBnlJJaPO6L/u/8eAp475PCZklR7xyBWCmCuHc+ZHDIVrNuKIA==
+  version "1.940.0"
+  resolved "https://registry.yarnpkg.com/snyk/-/snyk-1.940.0.tgz#a86ae6a3630e9fee32c7fbf9df33b2b343d00a3a"
+  integrity sha512-WdmsbdJq63Db5p4rC2HWW/qZaYjc8Kv1kEqYYBGApnAeSXMZxqjuqlHJP3DLFiNx/xXup9ruhQfeAXnpiGi0cw==
 
 sockjs@^0.3.21:
   version "0.3.21"
